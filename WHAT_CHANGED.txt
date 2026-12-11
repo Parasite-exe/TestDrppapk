@@ -1,0 +1,9 @@
+QuickDrop v1.9
+
+New: Android app (folder "android"). See android/README_ANDROID.md.
+- Same server, same panel, same features as the Chrome version. Build the APK with GitHub Actions
+  (Actions > Build Android APK > Run workflow) or Android Studio.
+- server.py now also runs inside the Android app. On Windows nothing changes.
+- Requests that arrive through any internet tunnel can no longer use the admin functions (safer).
+
+Windows: update as before (replace the folder, run install.bat, Reload the extension, Turn off/on).

@@ -1,0 +1,13 @@
+QuickDrop Helper includes:
+
+- cloudflared (Cloudflare, Inc.) - Apache License 2.0 - https://github.com/cloudflare/cloudflared
+  Used to create the optional internet link.
+- Python runtime (Python Software Foundation) - PSF License - https://www.python.org/
+- qrcode (Lincoln Loop and contributors) - BSD License - https://github.com/lincolnloop/python-qrcode
+  Used to draw QR codes.
+- PyInstaller (used to build the helper) - GPLv2 with bootloader exception - https://pyinstaller.org/
+
+Android app also includes:
+- Chaquopy (Chaquo Ltd) - MIT License - https://chaquo.com/chaquopy/   (runs the Python server on Android)
+- JSch, mwiede fork - BSD License - https://github.com/mwiede/jsch   (SSH tunnel for the internet link)
+- AndroidX libraries - Apache License 2.0

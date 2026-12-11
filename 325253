@@ -1,0 +1,13 @@
+shared/
+received/
+config.json
+host.json
+host.bat
+*.pid
+__pycache__/
+build/
+build_tools/
+dist/
+release_out/
+*.spec
+android/app/build/
